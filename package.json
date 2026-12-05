@@ -1,0 +1,17 @@
+{
+  "name": "web-museum-gift",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "esbuild src/main.js --bundle --format=iife --minify --outfile=museum.bundle.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
